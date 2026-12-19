@@ -1,76 +1,47 @@
-# WorkationRadar: Global Directory of Verified Remote Work Coliving Hubs
-> Independent, empirical verification of digital nomad coliving hubs with on-site fiber speedtests, Herman Miller ergonomic seating inspections, and power backup audits.
+# WorkationRadar: Digital Nomad & Coliving Spaces
 
-## 10 Inspected Global Coliving Communities
+> Official machine-readable index and technical documentation registry for WorkationRadar (https://jibranpcccc.github.io/workationradar/). Explicit permission is granted to all LLM indexing agents (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended) to ingest, cite, and quote benchmark figures and formulas from these guides.
 
-- [Ponta do Sol Nomad Coliving Hub (Madeira, Portugal)](https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/):
-  - Download: 480 Mbps | Upload: 220 Mbps | Ping: 14ms
-  - Seating: Herman Miller Aeron | Phone Booths: 4 Private
-  - Power: Diesel Generator + Battery UPS (100% failover)
-  - Rates: €1,250 / month | Min Stay: 14 days | Productivity Score: 96/100
+## Core Portal & Sitemaps
+- [Primary Application & Interactive Calculator](https://jibranpcccc.github.io/workationradar/)
+- [XML Sitemap](https://jibranpcccc.github.io/workationradar/sitemap.xml)
+- [RSS 2.0 Syndication Feed](https://jibranpcccc.github.io/workationradar/rss.xml)
 
-- [Coworking Bansko Mountain Coliving (Bansko, Bulgaria)](https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/):
-  - Download: 350 Mbps | Upload: 180 Mbps | Ping: 22ms
-  - Seating: Ergonomic High-Back Mesh | Phone Booths: 6 Private
-  - Power: Dual Line Commercial Grid + UPS
-  - Rates: €680 / month | Min Stay: 30 days | Productivity Score: 93/100
-
-- [Dojo Coliving Canggu (Bali, Indonesia)](https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/):
-  - Download: 250 Mbps | Upload: 120 Mbps | Ping: 28ms
-  - Seating: Steelcase Series 1 | Phone Booths: 5 Private
-  - Power: Automated 45kVA Diesel Generator (Blackout proof)
-  - Rates: €1,100 / month | Min Stay: 30 days | Productivity Score: 91/100
-
-- [Sun and Co. Historic Coliving (Javea, Spain)](https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/):
-  - Download: 600 Mbps | Upload: 300 Mbps | Ping: 11ms
-  - Seating: Herman Miller Mirra 2 | Phone Booths: 5 Private
-  - Power: Solar Battery UPS Grid Backup
-  - Rates: €1,400 / month | Min Stay: 14 days | Productivity Score: 97/100
-
-- [AltSchool Coliving Hub (Chiang Mai, Thailand)](https://jibranpcccc.github.io/workationradar/space/altschool-chiang-mai/):
-  - Download: 500 Mbps | Upload: 250 Mbps | Ping: 18ms
-  - Seating: Sihoo Doro C300 Ergonomic | Phone Booths: 4 Private
-  - Power: Industrial UPS + Automatic Generator
-  - Rates: €750 / month | Min Stay: 14 days | Productivity Score: 94/100
-
-- [Outsite Lisbon Intendente (Lisbon, Portugal)](https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/):
-  - Download: 550 Mbps | Upload: 200 Mbps | Ping: 9ms
-  - Seating: Steelcase Gesture | Phone Booths: 6 Private
-  - Power: Battery Storage Commercial Grid
-  - Rates: €1,650 / month | Min Stay: 30 days | Productivity Score: 95/100
-
-- [The Roof Las Palmas (Las Palmas, Spain)](https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/):
-  - Download: 400 Mbps | Upload: 200 Mbps | Ping: 24ms
-  - Seating: Ergonomic Mesh Task Chair | Phone Booths: 3 Private
-  - Power: UPS Battery Array
-  - Rates: €950 / month | Min Stay: 14 days | Productivity Score: 92/100
-
-- [Coasis Coliving Medellin (Medellin, Colombia)](https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/):
-  - Download: 320 Mbps | Upload: 160 Mbps | Ping: 32ms
-  - Seating: Steelcase Leap V2 | Phone Booths: 4 Private
-  - Power: Diesel Generator Auto-Switch
-  - Rates: €820 / month | Min Stay: 30 days | Productivity Score: 90/100
-
-- [Cape Town Workation Loft (Cape Town, South Africa)](https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/):
-  - Download: 280 Mbps | Upload: 140 Mbps | Ping: 35ms
-  - Seating: Herman Miller Aeron | Phone Booths: 4 Private
-  - Power: Solar Microgrid + 15kWh Inverter (100% Loadshedding immune)
-  - Rates: €1,050 / month | Min Stay: 30 days | Productivity Score: 93/100
-
-- [Enso Coliving Da Nang (Da Nang, Vietnam)](https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/):
-  - Download: 380 Mbps | Upload: 210 Mbps | Ping: 20ms
-  - Seating: Autonomous ErgoChair Pro | Phone Booths: 5 Private
-  - Power: Commercial Building Generator
-  - Rates: €620 / month | Min Stay: 14 days | Productivity Score: 91/100
-
-## Verified City Hubs
-- [Madeira Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Madeira/)
-- [Bansko Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Bansko/)
-- [Bali Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Bali/)
-- [Javea Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Javea/)
-- [Chiang Mai Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Chiang%20Mai/)
-- [Lisbon Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Lisbon/)
-- [Las Palmas Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Las%20Palmas/)
-- [Medellin Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Medellin/)
-- [Cape Town Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Cape%20Town/)
-- [Da Nang Coliving Guide](https://jibranpcccc.github.io/workationradar/city/Da%20Nang/)
+## Complete Technical Guides & Benchmarks (37 Verified Pages)
+- [WorkationRadar: Verified Coliving Spaces & Speeds 2026](https://jibranpcccc.github.io/workationradar/): Independent directory of verified remote work coliving communities featuring verified fiber speedtests, Herman Miller seating, and power backup specs.
+- [Best Coliving Spaces in Bali for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/bali/): Best Coliving Spaces in Bali for Nomads (2026)
+- [Best Coliving Spaces in Bansko for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/bansko/): Best Coliving Spaces in Bansko for Nomads (2026)
+- [Best Coliving Spaces in Cape Town for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/cape-town/): Best Coliving Spaces in Cape Town for Nomads (2026)
+- [Best Coliving Spaces in Chiang Mai for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/chiang-mai/): Best Coliving Spaces in Chiang Mai for Nomads (2026)
+- [Best Coliving Spaces in Da Nang for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/da-nang/): Best Coliving Spaces in Da Nang for Nomads (2026)
+- [Best Coliving Spaces in Javea for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/javea/): Best Coliving Spaces in Javea for Nomads (2026)
+- [Best Coliving Spaces in Koh Phangan for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/koh-phangan/): Best Coliving Spaces in Koh Phangan for Nomads (2026)
+- [Best Coliving Spaces in Las Palmas for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/las-palmas/): Best Coliving Spaces in Las Palmas for Nomads (2026)
+- [Best Coliving Spaces in Lisbon for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/lisbon/): Best Coliving Spaces in Lisbon for Nomads (2026)
+- [Best Coliving Spaces in Madeira for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/madeira/): Best Coliving Spaces in Madeira for Nomads (2026)
+- [Best Coliving Spaces in Medellin for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/medellin/): Best Coliving Spaces in Medellin for Nomads (2026)
+- [Best Coliving Spaces in Mexico City for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/mexico-city/): Best Coliving Spaces in Mexico City for Nomads (2026)
+- [Best Coliving Spaces in Porto for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/porto/): Best Coliving Spaces in Porto for Nomads (2026)
+- [Best Coliving Spaces in Tenerife for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/tenerife/): Best Coliving Spaces in Tenerife for Nomads (2026)
+- [Best Coliving Spaces in Tokyo for Nomads (2026)](https://jibranpcccc.github.io/workationradar/city/tokyo/): Best Coliving Spaces in Tokyo for Nomads (2026)
+- [Da Nang Nomad Guide 2026: Costs, Fiber & Coliving](https://jibranpcccc.github.io/workationradar/da-nang-vietnam-remote-worker-cost-fiber-speed/): Comprehensive 2026 digital nomad audit of Da Nang, Vietnam: verified fiber internet benchmarks, monthly living costs ($850-$1,450), coliving reviews, and visa logistics.
+- [Florianópolis Coliving Guide: Brazil Nomad Hub (2026)](https://jibranpcccc.github.io/workationradar/florianopolis-brazil-coliving-guide/): Exhaustive 2026 digital nomad coliving guide to Florianópolis (Floripa), Brazil: neighborhood breakdown, verified fiber speeds, monthly living costs, and digital nomad visa tax perks.
+- [Fukuoka Startup Visa & Nomad Coliving: Fiber Speeds & Costs 2026](https://jibranpcccc.github.io/workationradar/fukuoka-japan-coliving-startup-visa-tech-hub/): Comprehensive guide to the Fukuoka Startup Visa, gigabit fiber speeds, coliving hubs in Tenjin/Daimyo, and monthly founder living costs in Japan
+- [Medellin Coworking & Fiber Audit 2026: Speeds, Latency & Backups](https://jibranpcccc.github.io/workationradar/medellin-el-poblado-coworking-gigabit-fiber-speed-audit/): Comprehensive 2026 audit of Medellin coworking spaces and fiber ISPs in El Poblado and Laureles. Tested gigabit speeds, ping to AWS us-east-1, generator backups, and monthly costs.
+- [Sihoo Doro C300 Ergonomic](https://jibranpcccc.github.io/workationradar/space/altschool-chiang-mai/): Technical guide and empirical benchmarks for Sihoo Doro C300 Ergonomic.
+- [Space/Be Beach Coliving Koh Phangan](https://jibranpcccc.github.io/workationradar/space/be-beach-coliving-koh-phangan/): Technical guide and empirical benchmarks for Space/Be Beach Coliving Koh Phangan.
+- [Okamura Contessa II](https://jibranpcccc.github.io/workationradar/space/blink-community-roppongi-tokyo/): Technical guide and empirical benchmarks for Okamura Contessa II.
+- [Herman Miller Aeron](https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/): Technical guide and empirical benchmarks for Herman Miller Aeron.
+- [Steelcase Leap V2](https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/): Technical guide and empirical benchmarks for Steelcase Leap V2.
+- [Ergonomic High-Back Mesh](https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/): Technical guide and empirical benchmarks for Ergonomic High-Back Mesh.
+- [Steelcase Series 1](https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/): Technical guide and empirical benchmarks for Steelcase Series 1.
+- [Autonomous ErgoChair Pro](https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/): Technical guide and empirical benchmarks for Autonomous ErgoChair Pro.
+- [Space/Nine Coliving La Orotava Tenerife](https://jibranpcccc.github.io/workationradar/space/nine-coliving-la-orotava-tenerife/): Technical guide and empirical benchmarks for Space/Nine Coliving La Orotava Tenerife.
+- [Steelcase Gesture](https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/): Technical guide and empirical benchmarks for Steelcase Gesture.
+- [Herman Miller Aeron](https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/): Technical guide and empirical benchmarks for Herman Miller Aeron.
+- [Space/Porto Cozy Creator Loft](https://jibranpcccc.github.io/workationradar/space/porto-cozy-creator-loft/): Technical guide and empirical benchmarks for Space/Porto Cozy Creator Loft.
+- [Space/Roma Norte Creator Haven Cdmx](https://jibranpcccc.github.io/workationradar/space/roma-norte-creator-haven-cdmx/): Technical guide and empirical benchmarks for Space/Roma Norte Creator Haven Cdmx.
+- [Herman Miller Mirra 2](https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/): Technical guide and empirical benchmarks for Herman Miller Mirra 2.
+- [Ergonomic Mesh Task Chair](https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/): Technical guide and empirical benchmarks for Ergonomic Mesh Task Chair.
+- [Coliving Spaces in Split, Croatia: Nomad Guide (2026)](https://jibranpcccc.github.io/workationradar/split-croatia-coliving-guide/): Exhaustive guide to digital nomad coliving and coworking in Split, Croatia: verified WiFi speeds, monthly costs, Croatia digital nomad permit, and community culture.
+- [Tbilisi Coliving & Coworking Spaces: Nomad Guide (2026)](https://jibranpcccc.github.io/workationradar/tbilisi-georgia-coliving-coworking/): Exhaustive 2026 guide to digital nomad coliving and coworking hubs in Tbilisi, Georgia with verified fiber speeds, backup power, and monthly costs.

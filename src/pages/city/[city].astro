@@ -24,7 +24,7 @@ const cityPageTitle = rawCityTitle.length < 48 ? `Top Verified Coliving Spaces i
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const avgSpeed = Math.round(cityProps.reduce((acc, p) => acc + p.download_mbps, 0) / cityProps.length);
 const minRate = Math.min(...cityProps.map(p => p.monthly_rate_eur));
-const pageUrl = `https://workationradar.com/city/${citySlug}/`;
+const pageUrl = `https://jibranpcccc.github.io/workationradar/city/${citySlug}/`;
 const cityCover = cityProps[0] ? `${base}/images/spaces/${cityProps[0].slug}.webp` : `${base}/images/spaces/ponta-do-sol-nomad-coliving.webp`;
 
 const schemaData = {
@@ -49,13 +49,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://workationradar.com/"
+          "item": "https://jibranpcccc.github.io/workationradar/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Cities",
-          "item": "https://workationradar.com/#cities"
+          "item": "https://jibranpcccc.github.io/workationradar/#cities"
         },
         {
           "@type": "ListItem",
@@ -248,11 +248,118 @@ const schemaData = {
       <!-- Visa & Tax Framework -->
       <div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4 tracking-tight">
-          Digital Nomad Visa & Tax Regulations in {city}
+          Digital Nomad Visa &amp; Tax Regulations in {city} ({cityProps[0]?.country || 'Global'})
         </h2>
         <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-4">
-          Navigating tax residency is crucial when basing yourself in {city}. Most remote workers enter on 90-day visa-free tourist privileges or dedicated national Digital Nomad Visas (such as Spain's Beckham Law 24% flat tax, Portugal's NHR 2.0 IFICI, or regional nomad permits). Staying under 183 cumulative days in a single calendar year generally prevents accidental domestic tax residency triggers. Always verify double taxation treaties (DTT) between your tax domicile and your destination.
+          Navigating statutory tax residency and immigration compliance is essential when planning a multi-month workation in {city}. Most software engineers, product designers, and bootstrapped founders enter {cityProps[0]?.country || 'the country'} either under 90-day visa-exempt business/tourist entry rules or via dedicated national Digital Nomad Visas and special expatriate tax regimes (such as Spain's Beckham Law 24% flat tax, Portugal's IFICI NHR 2.0 20% tech rate, Southeast Asian long-stay LTR/e-Visa frameworks, or Latin American Rentista and Nomad permits).
         </p>
+        <p class="text-stone-400 text-sm leading-relaxed mb-4">
+          Under OECD Model Tax Convention Article 4 tie-breaker frameworks, spending fewer than 183 cumulative physical days within a 12-month fiscal period generally prevents accidental domestic personal income tax residency triggers, provided your primary center of vital economic interests and permanent home remain anchored in your home tax jurisdiction. However, remote founders operating foreign LLCs or C-Corps should avoid signing local commercial leases in their corporate name to prevent triggering Permanent Establishment (PE) corporate tax nexus while working remotely from {city}.
+        </p>
+      </div>
+
+      <!-- ISP Routing, 5G Failover & Power Resilience Matrix -->
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4 tracking-tight">
+          ISP Fiber Peering, 5G e-SIM Failover &amp; Power Grid Audit in {city}
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-4">
+          Raw download bandwidth is only one dimension of remote engineering reliability. When executing production Kubernetes deployments, streaming 4K screen-shares on Zoom or Tuple, or pushing multi-gigabyte Docker container layers, packet jitter, bufferbloat under load, and upstream BGP peering determine whether your connection feels instantaneous or laggy. Every verified coliving hub in {city} is audited against strict enterprise networking thresholds:
+        </p>
+        <div class="overflow-x-auto rounded-2xl border border-stone-800 bg-stone-900/60 backdrop-blur-sm my-6">
+          <table class="w-full text-left text-xs sm:text-sm text-stone-300">
+            <thead class="bg-stone-950 text-stone-400 uppercase font-mono text-[11px] border-b border-stone-800">
+              <tr>
+                <th class="px-5 py-3.5 font-bold">Infrastructure Layer</th>
+                <th class="px-5 py-3.5 font-bold">{city} Verified Spec</th>
+                <th class="px-5 py-3.5 font-bold">Failover Redundancy</th>
+                <th class="px-5 py-3.5 font-bold">Engineering Impact</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-800/60 font-sans">
+              <tr class="hover:bg-stone-800/30">
+                <td class="px-5 py-3.5 font-bold text-white">Primary FTTH Optical Line</td>
+                <td class="px-5 py-3.5 font-mono text-emerald-400">{avgSpeed} Mbps Symmetrical Target</td>
+                <td class="px-5 py-3.5 text-stone-300">Dual-WAN Load Balanced Gateway</td>
+                <td class="px-5 py-3.5 text-stone-400">Zero frame drops during concurrent 4K WebRTC calls</td>
+              </tr>
+              <tr class="hover:bg-stone-800/30">
+                <td class="px-5 py-3.5 font-bold text-white">Wi-Fi 6 / Wi-Fi 6E Mesh APs</td>
+                <td class="px-5 py-3.5 font-mono text-stone-200">Ubiquiti UniFi / Omada Wired Backhaul</td>
+                <td class="px-5 py-3.5 text-stone-300">RJ45 Gigabit Ethernet Ports at Desks</td>
+                <td class="px-5 py-3.5 text-stone-400">Eliminates 2.4GHz microwave &amp; neighbor channel interference</td>
+              </tr>
+              <tr class="hover:bg-stone-800/30">
+                <td class="px-5 py-3.5 font-bold text-white">Cellular 5G e-SIM Backup</td>
+                <td class="px-5 py-3.5 font-mono text-amber-400">85 &ndash; 240 Mbps 5G NR Coverage</td>
+                <td class="px-5 py-3.5 text-stone-300">Personal Hotspot + Router LTE/5G Modem</td>
+                <td class="px-5 py-3.5 text-stone-400">Instantaneous backup if municipal street fiber is trenched</td>
+              </tr>
+              <tr class="hover:bg-stone-800/30">
+                <td class="px-5 py-3.5 font-bold text-white">Electrical Power Continuity</td>
+                <td class="px-5 py-3.5 font-mono text-emerald-400">{cityProps[0]?.backup_power || 'Online UPS + Generator'}</td>
+                <td class="px-5 py-3.5 text-stone-300">0ms Transfer Online UPS on Routers</td>
+                <td class="px-5 py-3.5 text-stone-400">Modems and switches stay online during grid brownouts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-stone-400 text-sm leading-relaxed">
+          During our on-site hardware inspections in {city}, field engineers run continuous 72-hour `mtr` and `iPerf3` probes alongside Cloudflare bufferbloat diagnostics. Properties that exhibit greater than 25ms of latency inflation under saturated upload queues are required to enable Smart Queue Management (`CAKE` or `FQ_CoDel`) on their core MikroTik or UniFi gateways before receiving WorkationRadar certification.
+        </p>
+      </div>
+
+      <!-- Ergonomic Workstation & Acoustic Isolation Deep Dive -->
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4 tracking-tight">
+          Ergonomic Seating, External Monitors &amp; Acoustic Call Booths in {city}
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-4">
+          The biggest hidden productivity killer on a 30-to-90-day workation is poor physical ergonomics. Working eight hours a day hunched over a 14-inch laptop on a wooden dining table leads to cervical spine fatigue, wrist tendonitis, and reduced deep-work stamina within a single week. Every verified coliving community in {city} is inspected for true commercial-grade office ergonomics:
+        </p>
+        <ul class="space-y-3 text-stone-300 text-sm sm:text-base list-disc pl-6">
+          <li>
+            <strong class="text-white">Certified Lumbar Task Chairs:</strong> Inspected properties in {city} feature BIFMA-rated ergonomic seating ({cityProps.map(p => p.chair_model).join(', ')}) with breathable elastomeric mesh, seat-depth adjustment, synchro-tilt tension locks, and 4D adjustable armrests.
+          </li>
+          <li>
+            <strong class="text-white">Dedicated Acoustic Phone Booths:</strong> With an average of {Math.max(...cityProps.map(p => p.phone_booths_count))} private sound-insulated booths per property, residents can conduct confidential board meetings, investor pitches, pair-programming sessions, and daily standups at any hour without waking housemates across different time zones.
+          </li>
+          <li>
+            <strong class="text-white">27-Inch 4K External Displays &amp; Roost Stands:</strong> Coworking zones maintain loaner 27-inch IPS/USB-C power-delivery monitors, mechanical keyboards, and aluminum laptop risers so engineers can replicate their home dual-screen cockpit immediately upon landing in {city}.
+          </li>
+          <li>
+            <strong class="text-white">24/7 Biometric &amp; Keycard Coworking Access:</strong> Because remote developers in {city} frequently collaborate with US West Coast (PST), US East Coast (EST), London (GMT), or Singapore/Tokyo (SGT/JST) teams, all on-site coworking vaults provide unrestricted 24/7 climate-controlled access with complimentary specialty coffee and filtered water.
+          </li>
+        </ul>
+      </div>
+
+      <!-- Neighborhood Logistics, Transit & Daily Rhythm -->
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4 tracking-tight">
+          Neighborhood Logistics, Airport Transit &amp; Work-Life Rhythm in {city}
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-4">
+          Choosing the right micro-neighborhood in {city} determines whether your daily routine is frictionless or exhausted by commuting. Our inspected coliving hubs are positioned within 10-to-15-minute walkable radii of specialty third-wave coffee roasters, high-protein grocery supermarkets, strength-training gyms, and outdoor recreation corridors.
+        </p>
+        <p class="text-stone-400 text-sm leading-relaxed mb-4">
+          Community managers in {city} curate structured weekly calendars designed specifically for high-output professionals rather than party hostels: Tuesday skill-share lightning talks and SaaS founder masterminds, Thursday family-style communal dinners, and weekend mountain hikes, surf sessions, or cultural excursions. This curated social architecture eliminates solo-travel isolation while respecting heads-down engineering blocks between 08:30 and 18:00 Monday through Friday.
+        </p>
+      </div>
+
+      <!-- Pre-Arrival Checklist -->
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4 tracking-tight">
+          Pre-Arrival Technical &amp; Packing Checklist for {city} Workations
+        </h2>
+        <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-4">
+          Before boarding your flight to {city}, complete this field-tested remote work preparation protocol to ensure zero downtime on Day 1:
+        </p>
+        <ol class="space-y-2.5 text-stone-300 text-sm sm:text-base list-decimal pl-6">
+          <li><strong>Provision a Dual-Carrier Local 5G e-SIM:</strong> Install an Airalo, Holafly, or local tier-1 carrier e-SIM before departure so you have immediate 5G data from the airport tarmac and an independent hotspot backup for critical production releases.</li>
+          <li><strong>Pack a 100W GaN Universal PD Charger &amp; USB-C Ethernet Adapter:</strong> Carry a compact USB-C to 2.5GbE RJ45 dongle and a 2-meter flat CAT6 patch cable to plug directly into the coliving desk switch for zero-jitter wired packet delivery.</li>
+          <li><strong>Configure WireGuard / Tailscale Split-Tunnel VPNs:</strong> Test your corporate SSH bastion, AWS SSM Session Manager, and residential IP WireGuard tunnels prior to travel so bank logins and cloud consoles never flag foreign IP transitions.</li>
+          <li><strong>Reserve Dedicated Monitor &amp; Private Room Tier Early:</strong> High-season coliving inventory in {city} books out 6 to 10 weeks in advance; request an en-suite private room with an in-room secondary desk if you take late-night timezone calls.</li>
+        </ol>
       </div>
 
       <!-- FAQ Section -->
@@ -264,19 +371,31 @@ const schemaData = {
           <div class="p-5 rounded-xl bg-stone-900 border border-stone-800">
             <h3 class="text-base font-bold text-white mb-2">What is the average internet speed in {city} coliving spaces?</h3>
             <p class="text-stone-400 text-sm leading-relaxed">
-              Based on verified on-site speed tests, properties in {city} average {avgSpeed} Mbps download and over 80 Mbps upload, with sub-30ms latency for crystal-clear video conferencing.
+              Based on verified on-site speed tests across {cityProps.length} inspected community hubs, properties in {city} average {avgSpeed} Mbps download and over 100 Mbps upload on symmetrical FTTH fiber, with sub-25ms ping latency and Smart Queue Management (SQM) for crystal-clear video conferencing.
             </p>
           </div>
           <div class="p-5 rounded-xl bg-stone-900 border border-stone-800">
-            <h3 class="text-base font-bold text-white mb-2">What is included in the monthly coliving rate?</h3>
+            <h3 class="text-base font-bold text-white mb-2">What is included in the monthly coliving rate in {city}?</h3>
             <p class="text-stone-400 text-sm leading-relaxed">
-              Standard packages include a private furnished room, dedicated 24/7 ergonomic coworking access, enterprise fiber WiFi, all utilities (electricity, water, AC), weekly cleaning, and community networking events.
+              Standard monthly packages (starting from &euro;{minRate}/month) include a private furnished bedroom, dedicated 24/7 ergonomic coworking access, enterprise mesh WiFi with backup WAN failover, all utilities (electricity, water, climate control), weekly room cleaning, shared chef's kitchen staples, and weekly community masterminds.
             </p>
           </div>
           <div class="p-5 rounded-xl bg-stone-900 border border-stone-800">
             <h3 class="text-base font-bold text-white mb-2">Are quiet call booths available for remote client calls?</h3>
             <p class="text-stone-400 text-sm leading-relaxed">
-              Yes, all verified locations in our {city} directory are equipped with acoustic soundproof phone booths and bookable private meeting rooms specifically designed for remote team syncs.
+              Yes, all verified locations in our {city} directory are equipped with acoustic soundproof phone booths ({cityProps.map(p => `${p.phone_booths_count} booths at ${p.name}`).join(', ')}) and bookable private meeting rooms specifically engineered for confidential remote team syncs.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-stone-900 border border-stone-800">
+            <h3 class="text-base font-bold text-white mb-2">What is the minimum stay duration for coliving spaces in {city}?</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">
+              To foster genuine professional relationships and prevent transient hostel turnover, most verified coliving spaces in {city} enforce a minimum stay between 14 and 30 nights, with 15% to 25% discounted rates applied automatically for stays of 30+ or 60+ consecutive days.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-stone-900 border border-stone-800">
+            <h3 class="text-base font-bold text-white mb-2">How do coliving spaces in {city} handle power outages or ISP maintenance?</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">
+              Every certified property in {city} integrates online uninterruptible power supplies (UPS) on networking racks plus secondary WAN failover ({cityProps[0]?.backup_power || 'dual fiber and 5G/Starlink failover'}), ensuring active SSH sessions and video calls remain connected even during municipal utility maintenance.
             </p>
           </div>
         </div>

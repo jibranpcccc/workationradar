@@ -1,172 +1,271 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title><![CDATA[WorkationRadar - Digital Nomad & Coliving Spaces]]></title>
+    <title>WorkationRadar — Digital Nomad &amp; Coliving Spaces</title>
     <link>https://jibranpcccc.github.io/workationradar/</link>
-    <description><![CDATA[Empirical benchmarks, interactive client-side developer utilities, and comprehensive guides for Digital Nomad & Coliving Spaces.]]></description>
+    <description>Empirical benchmarks, interactive calculators, and production engineering guides from WorkationRadar.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Sep 2026 07:39:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 14 Oct 2026 08:28:30 +0000</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/workationradar/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
-      <title><![CDATA[WorkationRadar: Verified Coliving & Coworking Directory]]></title>
+      <title>WorkationRadar: Verified Coliving Spaces &amp; Speeds 2026</title>
       <link>https://jibranpcccc.github.io/workationradar/</link>
       <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Independent directory of verified remote work coliving communities featuring verified fiber speedtests, Herman Miller seating, and power backup specs.</description>
     </item>
     <item>
-      <title><![CDATA[Ponta do Sol Coliving Village (Madeira)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Bali for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/bali/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/bali/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Bali for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Coworking Bansko Mountain Coliving]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Bansko for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/bansko/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/bansko/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Bansko for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Dojo Coliving Canggu (Bali)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Cape Town for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/cape-town/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/cape-town/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Cape Town for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Sun and Co. Historic Coliving (Spain)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Chiang Mai for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/chiang-mai/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/chiang-mai/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Chiang Mai for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Remote Work & Coliving in Madeira Hub]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Madeira/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Madeira/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Da Nang for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/da-nang/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/da-nang/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Da Nang for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Bansko Digital Nomad Hub (Bulgaria)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Bansko/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Bansko/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Javea for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/javea/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/javea/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Javea for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Bali Coliving & Coworking Guide (Canggu & Ubud)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Bali/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Bali/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Koh Phangan for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/koh-phangan/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/koh-phangan/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Koh Phangan for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Lisbon Tech Nomad & Coliving Hub]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Lisbon/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Lisbon/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Las Palmas for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/las-palmas/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/las-palmas/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Las Palmas for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Javea Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Javea/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Javea/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Lisbon for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/lisbon/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/lisbon/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Lisbon for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Chiang Mai Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Chiang%20Mai/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Chiang%20Mai/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Madeira for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/madeira/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/madeira/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Madeira for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Las Palmas Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Las%20Palmas/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Las%20Palmas/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Medellin for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/medellin/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/medellin/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Medellin for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Medellin Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Medellin/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Medellin/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Mexico City for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/mexico-city/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/mexico-city/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Mexico City for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Cape Town Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Cape%20Town/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Cape%20Town/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Porto for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/porto/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/porto/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Porto for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Da Nang Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Da%20Nang/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Da%20Nang/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Tenerife for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/tenerife/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/tenerife/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Tenerife for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[Tokyo Digital Nomad Hub & Coliving Guide]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/city/Tokyo/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/Tokyo/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Best Coliving Spaces in Tokyo for Nomads (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/city/tokyo/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/city/tokyo/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Best Coliving Spaces in Tokyo for Nomads (2026)</description>
     </item>
     <item>
-      <title><![CDATA[AltSchool Coliving & Coworking (Chiang Mai)]]></title>
+      <title>Da Nang Nomad Guide 2026: Costs, Fiber &amp; Coliving</title>
+      <link>https://jibranpcccc.github.io/workationradar/da-nang-vietnam-remote-worker-cost-fiber-speed/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/da-nang-vietnam-remote-worker-cost-fiber-speed/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Comprehensive 2026 digital nomad audit of Da Nang, Vietnam: verified fiber internet benchmarks, monthly living costs ($850-$1,450), coliving reviews, and visa logistics.</description>
+    </item>
+    <item>
+      <title>Florianópolis Coliving Guide: Brazil Nomad Hub (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/florianopolis-brazil-coliving-guide/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/florianopolis-brazil-coliving-guide/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Exhaustive 2026 digital nomad coliving guide to Florianópolis (Floripa), Brazil: neighborhood breakdown, verified fiber speeds, monthly living costs, and digital nomad visa tax perks.</description>
+    </item>
+    <item>
+      <title>Fukuoka Startup Visa &amp; Nomad Coliving: Fiber Speeds &amp; Costs 2026</title>
+      <link>https://jibranpcccc.github.io/workationradar/fukuoka-japan-coliving-startup-visa-tech-hub/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/fukuoka-japan-coliving-startup-visa-tech-hub/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Comprehensive guide to the Fukuoka Startup Visa, gigabit fiber speeds, coliving hubs in Tenjin/Daimyo, and monthly founder living costs in Japan</description>
+    </item>
+    <item>
+      <title>Medellin Coworking &amp; Fiber Audit 2026: Speeds, Latency &amp; Backups</title>
+      <link>https://jibranpcccc.github.io/workationradar/medellin-el-poblado-coworking-gigabit-fiber-speed-audit/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/medellin-el-poblado-coworking-gigabit-fiber-speed-audit/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Comprehensive 2026 audit of Medellin coworking spaces and fiber ISPs in El Poblado and Laureles. Tested gigabit speeds, ping to AWS us-east-1, generator backups, and monthly costs.</description>
+    </item>
+    <item>
+      <title>Sihoo Doro C300 Ergonomic</title>
       <link>https://jibranpcccc.github.io/workationradar/space/altschool-chiang-mai/</link>
       <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/altschool-chiang-mai/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Sihoo Doro C300 Ergonomic.</description>
     </item>
     <item>
-      <title><![CDATA[Outsite Lisbon Coliving (Intendente)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <title>Space/Be Beach Coliving Koh Phangan</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/be-beach-coliving-koh-phangan/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/be-beach-coliving-koh-phangan/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Space/Be Beach Coliving Koh Phangan.</description>
     </item>
     <item>
-      <title><![CDATA[The Roof Coliving (Gran Canaria)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Coasis Coliving Laureles (Medellin)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Cape Town Workation Loft (Camps Bay)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Enso Coliving & Cafe (Da Nang Beach)]]></title>
-      <link>https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/</link>
-      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Blink Community Roppongi (Tokyo)]]></title>
+      <title>Okamura Contessa II</title>
       <link>https://jibranpcccc.github.io/workationradar/space/blink-community-roppongi-tokyo/</link>
       <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/blink-community-roppongi-tokyo/</guid>
-      <pubDate>Mon, 07 Sep 2026 07:39:09 GMT</pubDate>
-      <description><![CDATA[Production guide, benchmark analysis, and interactive tools for Digital Nomad & Coliving Spaces.]]></description>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Okamura Contessa II.</description>
+    </item>
+    <item>
+      <title>Herman Miller Aeron</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/cape-town-workation-loft/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Herman Miller Aeron.</description>
+    </item>
+    <item>
+      <title>Steelcase Leap V2</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/coasis-coliving-medellin/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Steelcase Leap V2.</description>
+    </item>
+    <item>
+      <title>Ergonomic High-Back Mesh</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/coworking-bansko-coliving/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Ergonomic High-Back Mesh.</description>
+    </item>
+    <item>
+      <title>Steelcase Series 1</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/dojo-coliving-canggu/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Steelcase Series 1.</description>
+    </item>
+    <item>
+      <title>Autonomous ErgoChair Pro</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/enso-coliving-da-nang/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Autonomous ErgoChair Pro.</description>
+    </item>
+    <item>
+      <title>Space/Nine Coliving La Orotava Tenerife</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/nine-coliving-la-orotava-tenerife/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/nine-coliving-la-orotava-tenerife/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Space/Nine Coliving La Orotava Tenerife.</description>
+    </item>
+    <item>
+      <title>Steelcase Gesture</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/outsite-lisbon-intendente/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Steelcase Gesture.</description>
+    </item>
+    <item>
+      <title>Herman Miller Aeron</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/ponta-do-sol-nomad-coliving/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Herman Miller Aeron.</description>
+    </item>
+    <item>
+      <title>Space/Porto Cozy Creator Loft</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/porto-cozy-creator-loft/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/porto-cozy-creator-loft/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Space/Porto Cozy Creator Loft.</description>
+    </item>
+    <item>
+      <title>Space/Roma Norte Creator Haven Cdmx</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/roma-norte-creator-haven-cdmx/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/roma-norte-creator-haven-cdmx/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Space/Roma Norte Creator Haven Cdmx.</description>
+    </item>
+    <item>
+      <title>Herman Miller Mirra 2</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/sun-and-co-javea/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Herman Miller Mirra 2.</description>
+    </item>
+    <item>
+      <title>Ergonomic Mesh Task Chair</title>
+      <link>https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/space/the-roof-las-palmas/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Technical guide and empirical benchmarks for Ergonomic Mesh Task Chair.</description>
+    </item>
+    <item>
+      <title>Coliving Spaces in Split, Croatia: Nomad Guide (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/split-croatia-coliving-guide/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/split-croatia-coliving-guide/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Exhaustive guide to digital nomad coliving and coworking in Split, Croatia: verified WiFi speeds, monthly costs, Croatia digital nomad permit, and community culture.</description>
+    </item>
+    <item>
+      <title>Tbilisi Coliving &amp; Coworking Spaces: Nomad Guide (2026)</title>
+      <link>https://jibranpcccc.github.io/workationradar/tbilisi-georgia-coliving-coworking/</link>
+      <guid isPermaLink="true">https://jibranpcccc.github.io/workationradar/tbilisi-georgia-coliving-coworking/</guid>
+      <pubDate>Wed, 14 Oct 2026 08:28:30 +0000</pubDate>
+      <description>Exhaustive 2026 guide to digital nomad coliving and coworking hubs in Tbilisi, Georgia with verified fiber speeds, backup power, and monthly costs.</description>
     </item>
   </channel>
 </rss>

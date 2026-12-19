@@ -11,7 +11,7 @@ interface Props {
 const { 
   title, 
   description, 
-  canonical = "https://workationradar.com", 
+  canonical = "https://jibranpcccc.github.io/workationradar", 
   schemaJson,
   image = "/images/spaces/ponta-do-sol-nomad-coliving.webp",
   type = "website"
@@ -25,7 +25,7 @@ const sitePrefix = "https://jibranpcccc.github.io/workationradar";
 const cleanPathname = Astro.url.pathname.startsWith('/workationradar')
   ? Astro.url.pathname.slice('/workationradar'.length)
   : Astro.url.pathname;
-const canonicalUrl = canonical && !canonical.includes("workationradar.com")
+const canonicalUrl = canonical && !canonical.includes("jibranpcccc.github.io")
   ? canonical
   : `${sitePrefix}${cleanPathname.startsWith('/') ? '' : '/'}${cleanPathname}`;
 
@@ -70,56 +70,15 @@ const ogImageUrl = image.startsWith('http')
 
     <!-- Search Console & Webmaster Verification -->
     <meta name="google-site-verification" content={import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || "google6fe267a998c19a9a"} />
-    <meta name="msvalidate.01" content={import.meta.env.PUBLIC_BING_SITE_VERIFICATION || "BING-VERIFICATION-WORKATIONRADAR"} />
-
-    <!-- Google Analytics 4 (GA4) Integration -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-WKR2026002"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-WKR2026002', { anonymize_ip: true });
-    </script>
-    <script is:inline>
-      // Zero-Cookie Privacy-Preserving Traffic Telemetry
-      try {
-        const pv = {
-          p: window.location.pathname,
-          r: document.referrer || 'direct',
-          t: new Date().toISOString()
-        };
-        const s = JSON.parse(localStorage.getItem('__site_telemetry') || '[]');
-        s.push(pv);
-        localStorage.setItem('__site_telemetry', JSON.stringify(s.slice(-50)));
-      } catch (e) {}
-    </script>
+    {import.meta.env.PUBLIC_BING_SITE_VERIFICATION && !import.meta.env.PUBLIC_BING_SITE_VERIFICATION.startsWith("BING-VERIFICATION-") && (
+      <meta name="msvalidate.01" content={import.meta.env.PUBLIC_BING_SITE_VERIFICATION} />
+    )}
 
     {schemaJson && (
       <script type="application/ld+json" set:html={schemaJson} />
     )}
-  
-    <!-- Fleet Master Analytics Beacon -->
-    <script is:inline>
-      (function() {
-        try {
-          var payload = JSON.stringify({
-            site: window.location.hostname,
-            path: window.location.pathname,
-            ref: document.referrer || "direct",
-            screen: window.innerWidth + "x" + window.innerHeight,
-            ts: Date.now()
-          });
-          var endpoint = "https://webhookwatch.vercel.app/api/track/";
-          if (navigator.sendBeacon) {
-            navigator.sendBeacon(endpoint, payload);
-          } else {
-            fetch(endpoint, { method: "POST", body: payload, keepalive: true, headers: { "Content-Type": "application/json" } }).catch(function(){});
-          }
-        } catch(e) {}
-      })();
-    </script>
 
-      <link rel="alternate" type="application/rss+xml" title="RSS 2.0 Feed" href="/rss.xml" />
+      <link rel="alternate" type="application/rss+xml" title="RSS 2.0 Feed" href={`${base}/rss.xml`} />
 
     <style is:global>
       /* Masterclass Editorial & Technical Typography for WorkationRadar (Amber/Stone Theme) */
